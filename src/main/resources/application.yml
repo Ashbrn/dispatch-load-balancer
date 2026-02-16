@@ -1,0 +1,11 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: dispatch-load-balancer
+
+logging:
+  level:
+    com.freight.dispatch: INFO
+    org.springframework: WARN
